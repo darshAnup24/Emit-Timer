@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Clean white background with black text */
+body {
+  background-color: #FFFFFF !important;
+  color: #37352F !important;
+}
